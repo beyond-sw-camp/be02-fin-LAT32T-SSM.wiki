@@ -1,3 +1,3 @@
 # 1. 단위 테스트 결과
-[단위 테스트 결과 바로가기](url)
+[단위 테스트 결과 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/1.-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
 
