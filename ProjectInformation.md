@@ -40,8 +40,7 @@
 ``` 
 
 #### Git 브랜치 전략
-
-
+<img src='http://drive.google.com/uc?export=view&id=1Zzdfj0PwP8-icrCwGIwuNb8K52qotaEi_link' /><br>
 
 
 
