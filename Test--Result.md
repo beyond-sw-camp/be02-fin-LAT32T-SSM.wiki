@@ -40,7 +40,7 @@
 ![로그인 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/a094e235-f473-406f-9c29-c8b489f8a256)
 ![스크린샷 2024-04-11 201743](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/69a34eaf-391b-4914-a1d1-b1fa9672badb)
 
-## 2. frontend 단위 테스트 결과
+## 2. 프론트엔드 단위 테스트 결과
 
 **사용한 프론트 단위 테스트 도구 : Jest**
 
