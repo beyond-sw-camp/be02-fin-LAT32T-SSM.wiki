@@ -12,6 +12,7 @@
 
 ### 공통 사항
 #### 커밋컨벤션
+
 :ballot_box_with_check: Feat: 기능 (새로운 기능)
 :ballot_box_with_check: Fix: 버그 (버그 수정)  
 :ballot_box_with_check: Refactor: 리팩토링  
