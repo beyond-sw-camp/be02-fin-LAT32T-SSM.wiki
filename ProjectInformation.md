@@ -40,7 +40,14 @@
 ``` 
 
 #### Git 브랜치 전략
-<img src='http://drive.google.com/uc?export=view&id=1Zzdfj0PwP8-icrCwGIwuNb8K52qotaEi_link' /><br>
+
+<img src='https://drive.google.com/uc?id=1Zzdfj0PwP8-icrCwGIwuNb8K52qotaEi'/><br>
+
+:ballot_box_with_check: main: 배포 단계의 출시될 수 있는 브랜치  
+:ballot_box_with_check: develop: 개발이 끝난 버전을 개발하는 브랜치   
+:ballot_box_with_check: feature: 기능을 개발하는 브랜치  
+
+
 
 
 
