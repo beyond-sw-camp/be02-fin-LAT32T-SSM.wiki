@@ -51,6 +51,15 @@
 ## SSM Server Architecture
 <img src='https://drive.google.com/uc?id=1deTB8WkCQe9UTjqvRUI8vCK26Ljy5sHG'/><br>
 
+**1. Kafka**
+부하 분사을 위해서 서버 Scale out 시 websocket 및 SseEmitter의 세션 동기화 부분에 문제가 있기 때문에 서버간 메세지를 주고 받기 위해 kafka broker 사용.
+
+**2. Scdf Batch**
+일정 알람을 위해 주기적으로 메인 서버의
+
+
+
+
 
 
 
