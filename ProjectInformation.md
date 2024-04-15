@@ -47,10 +47,9 @@
 :ballot_box_with_check: develop: 개발이 끝난 버전을 개발하는 브랜치   
 :ballot_box_with_check: feature: 기능을 개발하는 브랜치  
 
-
-
-
-
+---
+## SSM Server Architecture
+<img src='https://drive.google.com/uc?id=1deTB8WkCQe9UTjqvRUI8vCK26Ljy5sHG'/><br>
 
 
 
