@@ -52,10 +52,20 @@
 <img src='https://drive.google.com/uc?id=1deTB8WkCQe9UTjqvRUI8vCK26Ljy5sHG'/><br>
 
 **1. Kafka**  
-부하 분사을 위해서 서버 Scale out 시 websocket 및 SseEmitter의 세션 동기화 부분에 문제가 있기 때문에 서버간 메세지를 주고 받기 위해 kafka broker 사용.
+부하 분사을 위해서 서버 Scale out 시 websocket 및 SseEmitter의 세션 동기화 문제를 해결하기 위해 메세지를 주고 받을 수 있는 kafka broker 사용
 
-**2. Scdf Batch**  
-일정 알람을 위해 주기적으로 메인 서버의
+**2. SCDF Batch**  
+일정 알람을 위해 주기적으로 일정 조회하는 기능을 메인서버에서 분리 K8S의 SCDF를 활용해서 1분에 한번씩 Spring Batch를 실행
+
+**3. AWS S3**  
+SSM에서 사용하는 프로필 이미지를 저장 및 로드 하기 위해 AWS S3 활용
+
+**4. WAS**  
+kafka 외부브로커를 통해 두개 이상의 서버에서도 작동하게 설계 됐으며 본 프로젝트는 K8S의 LoadBalance 서비스에 의해 부하분산된다. 
+
+
+
+
 
 
 
