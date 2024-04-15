@@ -40,3 +40,29 @@
 ![로그인 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/a094e235-f473-406f-9c29-c8b489f8a256)
 ![스크린샷 2024-04-11 201743](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/69a34eaf-391b-4914-a1d1-b1fa9672badb)
 
+## 2. frontend 단위 테스트 결과
+
+**사용한 프론트 단위 테스트 도구 : Jest**
+
+---
+
+![스크린샷 2024-04-11 174050](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/0fd1ef04-28c5-47ee-b4fc-26f77db5cf92)
+
+**회원가입 페이지 랜더링 및 회원가입 테스트**
+
+1. 컴포넌트가 회원가입 텍스트를 랜더링 하는지 확인
+2. 회원가입 페이지의 입력값 설정후 테스트  'input[type="file"]'찾고, 'handleFileUpload' 가 호출되는지 확인 
+
+---
+
+**캘린더 컴포넌트 날짜에 따른 이벤트 색상 테스트**
+
+1. 날짜에 따른 이벤트 색상이 다른지 확인
+
+---
+
+**채팅방 페이지 랜더링 및 토글테스트**
+
+1. 컴포넌트가 채널 텍스트를 렌더링 하는지 확인
+2. 화살표가 토글되면 isArrowVisible 데이터 속성이 변경되는지 확인
+3. 채팅룸 목록이 숨겨지면 isChatRoomListVisible 데이터 속성이 변경되는지 확인
