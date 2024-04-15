@@ -1,1 +1,41 @@
-zz
+## 1. 백엔드 단위 테스트 결과
+
+**사용한 백엔드 단위 테스트 도구 : Junit5**
+
+
+### 채팅 방 목록 테스트
+- 채팅방 목록을 가져오는 API 요청을 올바르게 처리하는지 확인
+-  테스트는 토큰과 함께 채팅방 정보를 전달하고, "backend/chat/rooms"으로 요청을 보내 해당 요청에 대해 채팅방을 조회 하는지 검증
+![채팅 리스트 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/a743a6b1-c9c8-487a-9d50-30e2f45b1b43)
+![스크린샷 2024-04-11 201224](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/01aa1299-9e99-43ec-97b9-943216e1ca59)
+
+---
+
+### 일정 목록 테스트
+- 일정 목록을 가져오는 API 요청을 올바르게 처리하는지 확인
+- 테스트는 토큰과 함께 일정 4/10 ~ 4/30일을 전달하고, "/calendar/event/list"으로 요청을 보내 해당 요청에 대해 일정을 조회 하는지 검증
+![일정 리스트 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/c44517f9-eaef-4759-a444-ad472bcd8dd2)
+![스크린샷 2024-04-11 201207](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/dac9de45-4214-435e-bdc0-b83bcd0f520c)
+
+---
+
+### 회의실 목록 테스트
+- 모든 회의실 목록을 가져오는 API 요청을 올바르게 처리하는지 확인
+- 테스트는 가짜 회의실을 하나 전달하고, "/meetingroom/list"으로 요청을 보내 해당 요청에 대해 회의실을 조회 하는지 검증
+![회의실 리스트 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/b580ff52-0ad2-4ed8-a1ca-4d9bad10175c)
+![스크린샷 2024-04-11 201235](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/a773496d-cf2a-4434-89e7-29c0c4d319b4)
+
+---
+
+### 회원가입 및 로그인 테스트
+- 회원 가입 및 로그인 API 요청을 올바르게 처리하는지 확인
+- 회원 가입 테스트는 유저의 정보를 "/member/signup"으로 Json으로 전달하고 추가로 프로필 이미지를 멀티파트 폼으로 전달 후 성공을 반환하는지 검증
+![스크린샷 2024-04-11 172515](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/f66b5541-383c-4c6b-91a7-ea4126f652ee)
+![스크린샷 2024-04-12 091804](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/32e02d0d-f173-43ca-a51e-01647061973f)
+
+<br>
+
+- 로그인 테스트는 "/member/login"으로 유저의 정보를 전달하고 성공을 반환하는지 검증
+![로그인 테스트](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/a094e235-f473-406f-9c29-c8b489f8a256)
+![스크린샷 2024-04-11 201743](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/144295389/69a34eaf-391b-4914-a1d1-b1fa9672badb)
+
