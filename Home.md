@@ -8,4 +8,4 @@
 [단위 테스트 결과 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/Test--Result)
 
 ### FrontEnd
-[프론트엔드](url)
+[프론트엔드 바로가](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/FrontEnd)
