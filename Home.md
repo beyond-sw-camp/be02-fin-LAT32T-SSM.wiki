@@ -1,13 +1,16 @@
-### Project Information
+### 1. Project Information
 [프로젝트 정보 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/ProjectInformation)
 
-### Issue Posting
+### 2. Issue Posting
 [Issue Posting 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/Issue-Posting)
 
-### FrontEnd
-[프론트엔드 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/FrontEnd)
+### 3. Front-End
+[프론트엔드 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/Front%E2%80%90End)
 
-### K8S Cluster
+### 4. Back-End
+[백엔드 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/Back%E2%80%90End)
+
+### 4. K8S Cluster
 [K8S Cluster 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/K8S%E2%80%90Cluster)
 
 ### CI/CD
