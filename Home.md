@@ -11,7 +11,7 @@
 [프론트엔드 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/FrontEnd)
 
 ### K8S Cluster
-[K8S Cluster 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/K8S-Cluster)
+[K8S Cluster 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/K8S%E2%80%90Cluster)
 
 ### CI/CD
 [CI/CD 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/CI_CD)
