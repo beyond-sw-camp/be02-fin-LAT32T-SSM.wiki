@@ -9,3 +9,6 @@
 
 ### FrontEnd
 [프론트엔드 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/FrontEnd)
+
+### CI/CD
+[CI/CD 바로가기](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/wiki/CICD)
