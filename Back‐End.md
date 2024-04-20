@@ -1,9 +1,6 @@
 ### 0. 백엔드 기술 스택
 
 <br>
-
-
-#### :computer:&nbsp;Back
 <div align="center">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
 <img src="https://img.shields.io/badge/Maven-02303A?style=for-the-badge&logo=maven&logoColor=white">
