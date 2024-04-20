@@ -47,7 +47,7 @@
 
 <br>
 
-### 주요 기능
+### 2. 주요 기능
 <summary><b>일정</b></summary>
 
 ### ✅ 일정 기능
@@ -146,7 +146,7 @@
 * **SSE**
   * 서버의 데이터를 실시간으로, 지속적으로 Streaming 하는 기술
   * SSE 동작 방식
-    <br><img width="50%"  src="./img/https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/1ee759ae-3b16-49e6-8344-06e519c7e60e">
+    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/6cbc5ace-0858-431d-988e-3db97bf7263a">
 * **SSE vs FCM(Firebase Cloud Messaging)**
   1. 간단한 서버-클라이언트 통신 구현
      * SSE는 HTTP 표준을 기반으로 한 간단한 방식으로 구현이 가능하지만 FCM은 Firebase 계정 설정, 프로젝트 생성, 애플리케이션 등록 등 초기 설정 과정이 필요하다.
@@ -191,7 +191,7 @@
 
 * **SCDF 대쉬보드**
     <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/6b6c45de-ef49-4"><br>SCDF 어플리케이션 생성</p>
+    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e6801044-13ad-40b4-bb97-c7ac526e747a"><br>SCDF 어플리케이션 생성</p>
 
     <p align="center">
     <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f36da7d-ce44-49f5-be23-389ef9004d00"><br>SCDF 태스크 생성</p>
@@ -221,4 +221,4 @@
      - RabbitMQ는 메시지 큐에 저장되어 있던 메시지를 Consumer가 가져가게 되면 메시지 큐에서 해당 메시지를 삭제한다.
      반면에 Kafka는 메시지를 로그 파일에 추가하여 보존 기간이 만료될 때까지 보관된다.
 
-<br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/60771536-ee44-482c-b3b2-490c574d5d3d">
+<br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/df238fc0-da92-47bf-a41b-7088a3c140bb">
