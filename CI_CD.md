@@ -1,38 +1,71 @@
-ci/cd 설명
+# 0️⃣ 사용 기술 스텍
+<div align="center">
+<img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/centos-262577?style=for-the-badge&logo=centos&logoColor=white" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" style="border-radius: 5px;">
+<br>
+<img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" style="border-radius: 5px;">
+<img src="https://img.shields.io/badge/webhook-2088FF?style=for-the-badge&logo=webhook&logoColor=white" style="border-radius: 5px;">
+</div>
+<br>
+<details>
+    <summary>
+<span style="font-size:150%"> 상세 기술 스택 </span></summary>
 
-## 1. Jenkins
+- OS : CentOS 8, Linux
+- Container : Docker v26.0.0
+- CI/CD : Jenkins v2.440.1
+- Notification : Slack plugin
+</details>
 
-![pngegg (2)](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/a3ccebff-8599-4240-8b46-17eb0450ece7)
-- 젠킨스에 대한 설명
-- 젠킨스는 CI/CD를 위한 오픈소스 도구이다.
-- 다양한 플러그인을 통한 CI/CD 환경을 확장할 수 있다.
+# 1️⃣ Jenkins
+<p align="center">
+<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/a3ccebff-8599-4240-8b46-17eb0450ece7"></p>
 
-## 2. Jenkins vs GitHub Action
+* 현재 LAT32T 프로젝트에서 CI/CD 도구로 젠킨스를 사용하고 있다.
+* 프론트 엔드와 백 엔드를 젠킨스 파일(파이프 라인)로 관리하고 있다.
+* 깃허브 webhook을 젠킨스가 받을 수 있게 설정하였고, SSH 플러그인을 사용하여 k8s master 노드로 CD(지속적인 배포)를 할 수 있게 구성하였다.
 
-![jenkinsvsgithub](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/36d24503-ba2e-4e8e-a73f-bb1480e0034d)
-- 젠킨스와 깃허브 액션 비교
+<br>
 
-- 젠킨스
-- 파이프라인을 한 곳에서 관리가 가능
-- UI를 통해서 관리하기 때문에 개발 용이성 증가
-- 더 많은 플러그인 지원
-- 처리속도가 더 빠름(빌드를 할 때 이미 내부에 파이프라인을 위한 라이브러리가 저장되어 있음)
-- 따로 서버가 필요해서 그에 따른 비용이 증가
+# 2️⃣ Jenkins vs GitHub Action
+<p align="center">
+<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/36d24503-ba2e-4e8e-a73f-bb1480e0034d">
+<br>Jenkins VS GitHub Actions</p>
 
-- 깃허브 액션
-- 손쉬운 구성으로 빠른 CI/CD 구축이 가능
-- 처리속도가 더 느림(액션을 외부에서 받아 오는 과정이 있어서 처리속도가 비교적 느림)
-- 따로 서버가 필요 없어서 개발 용이성 증가
+## 🥊 젠킨스와 깃허브 액션 비교
+<p align="center">
+<img width="85%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/73027118-c689-41e1-9823-3b1fcc7da1b2">
+<br>젠킨스와 깃허브 액션 비교 표</p>
 
-## 3. VMware vs Docker In Docker
+### 💡 젠킨스를 선택한 이유
+* 젠킨스에서는 대시보드를 제공하여 개발자가 관리할 수 있고, 하나의 파이프 라인으로 전체 CI/CD를 관리할 수 있기 때문에 LAT32T 프로젝트에 적용하였다.
+* 프로젝트가 확장됨에 따라서 보다 빠른 빌드 속도가 필요했다. 깃허브 액션은 Action을 외부에서 받아 오는 과정이 필요하지만 젠킨스는 빌드를 실행할 때 이미 내부에 파이프라인을 위한 라이브러리가 저장되어 있는 것을 가져오기 때문에 젠킨스가 빌드 속도 측면에서 더 우수하다고 판단하였다.
 
-![vmwarevsdocker](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/7b9bd682-5264-4f7b-9d60-14f044e54b7e)
-- 가상 머신으로 띄우기와 도커로 띄우기 비교
+<br>
 
+### 😢 젠킨스를 통한 아쉬운 점
+* 젠킨스를 이용하기 위해서는 따로 서버가 필요하였고, VMware로 젠킨스 전용 가상 머신(2core, 4GB)을 생성하여 구성하였다. 
+* 하지만 프로젝트 초기에는 빌드하는데 있어 문제가 없었지만 프로젝트가 길어지고 빌드를 하는 횟수가 많아지니 서버의 리소스가 부족한 상황이 발생하여 최종적으로 4core와 8GB 메모리로 서버를 구성하게 되었다.
 
+<br>
 
-## 4. Backend 파이프라인
-![jenkins-backend](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/43179ab5-61d4-4a9f-b063-4a7808fb41f2)
+# 3️⃣ VMware vs Docker In Docker
+<p align="center">
+<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/7b9bd682-5264-4f7b-9d60-14f044e54b7e">
+<br>VMware vs Docker In Docker</p>
+
+## 🥊 가상 머신으로 띄우기와 도커로 띄우기 비교
+
+<br>
+
+# 4️⃣ Backend 파이프라인
+<p align="center">
+<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/43179ab5-61d4-4a9f-b063-4a7808fb41f2">
+<br>Backend 파이프라인</p>
 
 1. 🚀 git push
     - 각 브랜치에서 작업이 끝난 후 PR을 요청하여 develop 브랜치에 push를 진행한다.
@@ -58,8 +91,17 @@ ci/cd 설명
 8. 💬 Send Slack Alert
     - 앞선 모든 과정에서 성공 및 실패할 시 slack 알림을 보낸다.
 
-## 5. Frontend 파이프라인
-![jenkins-front](https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/e51a610e-6f53-4cad-ab10-36f201410c1d)
+<br>
+<p align="center">
+<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/42ef13b8-70ff-4d3d-8fcb-5d76115b9c1a">
+<br>Backend 파이프라인 빌드 완료 사진</p>
+
+<br>
+
+# 5️⃣ Frontend 파이프라인
+<p align="center">
+<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/e51a610e-6f53-4cad-ab10-36f201410c1d">
+<br>Frontend 파이프라인</p>
 
 1. 🚀 git push
    - 각 브랜치에서 작업이 끝난 후 PR을 요청하여 develop 브랜치에 push를 진행한다.
@@ -84,7 +126,14 @@ ci/cd 설명
 9. 💬 Send Slack Alert
    - 앞선 모든 과정에서 성공 및 실패할 시 slack 알림을 보낸다.
 
-## 6. Slack Notification
+<br>
+<p align="center">
+<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/0500c9f6-091f-48ac-8af4-bfc70912d657">
+<br>Frontend 파이프라인 빌드 완료 사진</p>
+
+<br>
+
+# 6️⃣ Slack Notification
 - 성공과 실패 메시지에 포함되는 내용
   - 슬렉 알림 색깔 ex) Green, Red
   - 성공 및 실패 메시지 ex) SUCCESSFUL, FAILED
