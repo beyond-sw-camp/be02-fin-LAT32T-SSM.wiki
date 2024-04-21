@@ -19,18 +19,9 @@
 ## 1. 소프트웨어 아키텍처
 ### ✅ MVC 패턴
 * Model, View, Controller라는 3가지 구성 요소로 이루어진 소프트웨어 엔지니어링 아키텍처 패턴
-  1. 모델(Model)
-     * 데이터와 비즈니스 로직을 처리. 
-     * Controller에게 받은 데이터를 가공하는 역할을 수행
-  2. 뷰(View)
-     * 사용자 인터페이스 요소. 
-     * Controller에게 받은 Model의 데이터를 사용자에게 시각적으로 보여주기 위한 역할을 수행
-  3. 컨트롤러(Controller)
-     * Model과 View 사이에서 데이터 흐름을 제어
-     * 사용자가 접근한 URL에 따라 요청을 파악하고 URL에 적절한 Method를 호출하여 Service에서 비즈니스 로직을 처리
 
 <p align="center">
-  <br><img src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/9d76309a-4bd5-4e8c-bee7-b5d90905fd5f">
+  <br><img width="20%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/9d76309a-4bd5-4e8c-bee7-b5d90905fd5f">
 
 ---
 
@@ -50,7 +41,7 @@
   4. 데이터 계층 (Database Layer)
       * 실제 데이터를 저장하는 계층
 <p align="center">
-  <br><img width="500" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/154a8869-802b-4edb-a53e-8a58458ca1cb"></p>
+  <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/9f7ddd4b-d725-46c0-86ac-3a62053f6c35"></p>
 
 ---
 
@@ -62,11 +53,44 @@
 > 3. 개발 과정이 병렬적으로 진행될 수 있어 프로젝트 전체의 개발 속도를 높일 수 있다.
 > 
 > * 레어어드 아키텍처
-> 1. 각 계층이 특정 역할을 담당함으로써 개발과정이 간소화되고 테스트및 후속 확장이 용이해서 개발 비용과 시간을 절약할 수 있음
+> 1. 각 계층이 특정 역할을 담당함으로써 개발 과정이 간소화되고 테스트및 후속 확장이 용이해서 개발 비용과 시간을 절약할 수 있음
 > 2. 각 계층은 다른 애플리케이션에서도 재사용 가능
 > 3. 팀 별로 계층을 나누어 개발할 수 있어 프로젝트 관리가 효율적
 >
 > ➡️ 유지보수성, 재사용성, 확장성, 개발용이성을 고려하여 MVC 패턴, 레이어드 아키텍처가 채택되었다.
+
+* SSM Backend 코드 개발 구조
+  <br><img width="20%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/2ef841a7-3e5d-4fc6-a2d5-eddbe73008a1">
+  1. Controller
+    * 사용자의 요청을 받고 해당 요청을 처리한 후 응답을 반환 
+    * 비즈니스 로직이 실행될 수 있도록 Service 계층에 요청 전달
+  2. Model
+    * 데이터와 비즈니스 로직을 처리. 
+    * Controller에게 받은 데이터를 가공하는 역할
+      1. Entity: 데이터베이스의 테이블과 직접적으로 매핑되는 클래스
+      2. Request(DTO): 클라이언트에서 서버로 데이터를 전송할 때 사용되는 객체, 데이터 전송을 목적으로 하는 데이터 객체
+      3. Response(DTO): 서버에서 클라이언트로 데이터를 전송할 때 사용되는 객체, 데이터 전송을 목적으로 하는 데이터 객체
+  3. Repository
+    * 데이터베이스와의 상호작용을 추상화하는 역할
+    * Spring Data JPA를 통해 리포지토리 인터페이스를 제공
+    * 다양한 조회 기능 및 N+1 문제를 해결하기 위해 QueryDSL 적용
+  4. Service
+    * 컨트롤러와 리포지토리 사이에서 모델 데이터의 처리와 변환 
+    * 비즈니스 로직 실행
+  5. Exception
+    * 발생할 수 있는 예외 상황을 관리하고 처리
+    * 오류가 발생했을 때 시스템이 안정적으로 동작하게 하고 사용자에게 이해하기 쉬운 오류 메시지를 제공
+
+> SSM 프로젝트에서는 Controller와 View를 엄격히 분리함으로써 유지보수와 확장성을 강화하였다. 또한 프론트엔드와 백엔드의 역할을 명확하게 구분하여 개발 속도와 효율성의 향상을 기대했다.
+
+* 적용 구조도
+  * SSM MVC 패턴
+<p align="center">
+  <br><img src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/4a6fa556-6f08-41c7-b2d0-793179b7c6bf">
+
+  * SSM 레이어드 아키텍처
+<p align="center">
+  <br><img width="500" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/154a8869-802b-4edb-a53e-8a58458ca1cb"></p>
 
 ---
 
