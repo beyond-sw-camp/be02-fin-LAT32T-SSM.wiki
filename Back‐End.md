@@ -79,14 +79,14 @@
 
 * **일정 등록 기능**
   * 사용자는 일정 제목, 일정 시작 시간, 일정 종료 시간, 일정 내용, 일정 참가자, 채팅방 이름, 회의실 등의 데이터를 입력하여 일정을 등록할 수 있다.
-    <br><img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ed5a97f9-dc35-4afb-bb8a-13055a6dbcdf">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ed5a97f9-dc35-4afb-bb8a-13055a6dbcdf">
 * **일정 월별 조회 기능**
   * 사용자는 자신의 개인 일정을 조회할 수 있다.
   * 사용자는 같은 채팅방에 존재하는 사용자의 일정을 내 일정과 조회할 수 있다.
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/00f9a811-b50c-4ff7-8f92-33cd9a52e8ce">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/00f9a811-b50c-4ff7-8f92-33cd9a52e8ce">
 * **일정 상세 조회 기능**
   * 사용자는 원하는 날짜의 일정을 개별 조회할 수 있다.
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/d85383b5-33be-4752-952d-1a2478aa32e8">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/d85383b5-33be-4752-952d-1a2478aa32e8">
 
 ---
 
@@ -98,20 +98,20 @@
   * 원하는 날짜 및 시간에 회의실이 공실일 경우 예약이 가능하다.
   * 예약이 완료된 회의실은 다른 사용자가 예약할 수 없다.
   * 회의실 예약 성공 시
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/765c38d7-ba57-4691-a25f-b0b751b4ef02">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/765c38d7-ba57-4691-a25f-b0b751b4ef02">
   * 해당 시간에 회의실이 이미 예약이 된 경우 예약 실패
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/92545203-9005-4fb7-93e2-e31157fdf0a7">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/92545203-9005-4fb7-93e2-e31157fdf0a7">
 * **회의실 예약 내역 조회**
   * 회의실에 예약된 일정들을 볼 수 있다.
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/605f488a-f39b-43c8-bd7b-4db1c62094c8">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/605f488a-f39b-43c8-bd7b-4db1c62094c8">
 * **현재 회의실 조회**
   * 현재 사용 중인 회의실과 미사용 중인 회의실을 조회할 수 있다.
   * 회의실 예약 전 회의실 현황 조회
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ce294466-f8c1-47ed-82ac-2c4a22cc8ae7">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ce294466-f8c1-47ed-82ac-2c4a22cc8ae7">
   * 회의실 예약 등록
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/91db9865-0ce9-417d-b845-7141675be2d9">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/91db9865-0ce9-417d-b845-7141675be2d9">
   * 회의실 예약 후 회의실 현황 조회
-    <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/672b9430-0472-4f4e-add6-48ec7f58a330">
+    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/672b9430-0472-4f4e-add6-48ec7f58a330">
 
 ---
 
@@ -122,7 +122,7 @@
 * **QueryDSL**
   * 쿼리 생성에 특화된 프레임워크
   * QueryDSL 동작 방식
-  <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/5780fd2b-0e85-4d31-80cf-534945a2c85f">
+  <br><img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/5780fd2b-0e85-4d31-80cf-534945a2c85f">
 
 * **QueryDSL vs JPQL**
   * 타입 안정성 체크가 가능
@@ -131,9 +131,9 @@
     * QueryDSL은 빌더 패턴 구조로 으로 가독성 있는 데이터 세팅이 가능하고 쿼리 작성시 제약 조건 등을 메서드 추출을 통해 재사용할 수 있지만 JPQL은 문자열을 조작하는 방식으로 로직을 구성해야 하므로 코드가 직관적이지 않고 가독성이 떨어진다.
     * 같은 기능을 QueryDSL과 JPQL로 구현했을 때 비교
       * JPQL
-        <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/90c1b3e9-bb05-4416-8d5a-da95d05f6702"><br>
+        <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/90c1b3e9-bb05-4416-8d5a-da95d05f6702"><br>
       * QueryDSL ️➡️ 빌더패턴 구조로 코드 가독성이 더 높다.
-        <br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/01d810d5-8e24-4d6d-9f0b-509479988904">
+        <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/01d810d5-8e24-4d6d-9f0b-509479988904">
        
 > 코드의 가독성과 유지보수성을 고려하여 QueryDSL을 사용하여 조회 기능을 구현했다.
 
@@ -173,7 +173,7 @@
   * WebSocet만으로 채팅을 구현할 경우 해당 메시지가 어떤 요청인지, 어떤 포맷으로 오는지, 메시지 통신 과정을 어떻게 처리해야 하는지 정해져 있지 않으므로 메시지 형식을 각각 커스터마이징해야 함.
   * 하지만 STOMP는 메시지의 형식, 유형, 내용 등을 정의해주는 프로토콜이므로 규격을 갖춘 메시지를 보낼 수 있다.
   * MessageMapping 어노테이션을 이용해 메시지를 엔드포인트 별로 분리해서 관리할 수 있다. 
-    <br><img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e1eef5d8-1641-47ab-bdac-719a83deb7bc">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e1eef5d8-1641-47ab-bdac-719a83deb7bc">
     > SSM은 일정 참여자들의 일정을 등록하고 관리하는 그룹 채팅방이 필요했기에 STOMP로 채팅 기능을 고도화 시켰다.
 
 ---
@@ -205,7 +205,7 @@
 > 기존 @Scheduled 어노테이션을 사용한 스케줄링 방식으로 서버의 부하가 발생하여 Spring Batch를 톻해 알람 기능을 구현하였다.
 * 기존의 서비스 코드로는 서버의 부하로 인해 안정적인 서비스 제공이 어렵다고 판단하였다.
   <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/774f68eb-78aa-4f95-b7fc-0b50fc1bf877"><br>배치 적용 전</p> 
+    <br><img width="60%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/774f68eb-78aa-4f95-b7fc-0b50fc1bf877"><br>배치 적용 전</p> 
 * **Spring Batch**
   1. 역할 분리
      * Job, Step, Tasklet을 통해 역할을 분리하여 각각의 역할에 맞게 구현하였다.
@@ -214,7 +214,7 @@
      * 부하 분산을 통해 기존 메인 서버의 부하를 줄이고 배치 서버에서 오류가 발생했을 때 영향을 최소화하여 안정적인 서비스를 제공할 수 있다.
      * 스케줄러는 k8s 클러스터 내에서 실행시키기 위해 Spring Cloud Data Flow를 사용하여 크론 잡으로 실행하였다.
     <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/f95d260d-c9d9-4439-ac4b-905af02183c7"><br>배치 적용 후</p>
+    <br><img width="60%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/f95d260d-c9d9-4439-ac4b-905af02183c7"><br>배치 적용 후</p>
 
 ---
 
@@ -236,13 +236,13 @@
 
 * **SCDF 대쉬보드**
     <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e6801044-13ad-40b4-bb97-c7ac526e747a"><br>SCDF 어플리케이션 생성</p>
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e6801044-13ad-40b4-bb97-c7ac526e747a"><br>SCDF 어플리케이션 생성</p>
 
     <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f36da7d-ce44-49f5-be23-389ef9004d00"><br>SCDF 태스크 생성</p>
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f36da7d-ce44-49f5-be23-389ef9004d00"><br>SCDF 태스크 생성</p>
 
     <p align="center">
-    <br><img width="30%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/85c4b758-9132-482d-9a21-b6ae696b8406"><br>SCDF 스케쥴 생성</p>
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/85c4b758-9132-482d-9a21-b6ae696b8406"><br>SCDF 스케쥴 생성</p>
 </details>
 
 ---
@@ -252,7 +252,7 @@
 > 서버 이중화로 인한 데이터 동기화 문제로 채팅과 알람 기능에 외부 메시지 브로커를 추가하였다.
 
 <p align="center">
-<br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f85a5e0-91c0-478e-b0d7-8a2355b55301">
+<br><img width="60%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f85a5e0-91c0-478e-b0d7-8a2355b55301">
 
 > 인프라 비용 감소와 운영 리소스를 효율적으로 관리하기 위해 하나의 메시지 브로커를 사용하기로 판단하였고, Kafka를 채택하여 구현하였다.
 
@@ -270,4 +270,4 @@
      반면에 Kafka는 메시지를 로그 파일에 추가하여 보존 기간이 만료될 때까지 보관된다.
 
 <p align="center">
-<br><img width="50%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/df238fc0-da92-47bf-a41b-7088a3c140bb">
+<br><img width="60%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/df238fc0-da92-47bf-a41b-7088a3c140bb">
