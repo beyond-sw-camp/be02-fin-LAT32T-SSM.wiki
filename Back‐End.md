@@ -79,14 +79,14 @@
 
 * **일정 등록 기능**
   * 사용자는 일정 제목, 일정 시작 시간, 일정 종료 시간, 일정 내용, 일정 참가자, 채팅방 이름, 회의실 등의 데이터를 입력하여 일정을 등록할 수 있다.
-    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ed5a97f9-dc35-4afb-bb8a-13055a6dbcdf">
+    <br><img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ed5a97f9-dc35-4afb-bb8a-13055a6dbcdf">
 * **일정 월별 조회 기능**
   * 사용자는 자신의 개인 일정을 조회할 수 있다.
   * 사용자는 같은 채팅방에 존재하는 사용자의 일정을 내 일정과 조회할 수 있다.
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/00f9a811-b50c-4ff7-8f92-33cd9a52e8ce">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/00f9a811-b50c-4ff7-8f92-33cd9a52e8ce">
 * **일정 상세 조회 기능**
   * 사용자는 원하는 날짜의 일정을 개별 조회할 수 있다.
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/d85383b5-33be-4752-952d-1a2478aa32e8">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/d85383b5-33be-4752-952d-1a2478aa32e8">
 
 ---
 
@@ -98,20 +98,20 @@
   * 원하는 날짜 및 시간에 회의실이 공실일 경우 예약이 가능하다.
   * 예약이 완료된 회의실은 다른 사용자가 예약할 수 없다.
   * 회의실 예약 성공 시
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/765c38d7-ba57-4691-a25f-b0b751b4ef02">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/765c38d7-ba57-4691-a25f-b0b751b4ef02">
   * 해당 시간에 회의실이 이미 예약이 된 경우 예약 실패
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/92545203-9005-4fb7-93e2-e31157fdf0a7">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/92545203-9005-4fb7-93e2-e31157fdf0a7">
 * **회의실 예약 내역 조회**
   * 회의실에 예약된 일정들을 볼 수 있다.
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/605f488a-f39b-43c8-bd7b-4db1c62094c8">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/605f488a-f39b-43c8-bd7b-4db1c62094c8">
 * **현재 회의실 조회**
   * 현재 사용 중인 회의실과 미사용 중인 회의실을 조회할 수 있다.
   * 회의실 예약 전 회의실 현황 조회
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ce294466-f8c1-47ed-82ac-2c4a22cc8ae7">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ce294466-f8c1-47ed-82ac-2c4a22cc8ae7">
   * 회의실 예약 등록
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/91db9865-0ce9-417d-b845-7141675be2d9">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/91db9865-0ce9-417d-b845-7141675be2d9">
   * 회의실 예약 후 회의실 현황 조회
-    <br><img width="80%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/672b9430-0472-4f4e-add6-48ec7f58a330">
+    <br><img width="100%"  src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/672b9430-0472-4f4e-add6-48ec7f58a330">
 
 ---
 
