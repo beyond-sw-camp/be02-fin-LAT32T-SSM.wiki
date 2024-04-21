@@ -15,10 +15,10 @@
     <summary>
 <span style="font-size:150%"> 상세 기술 스택 </span></summary>
 
-- OS : CentOS 8, Linux
-- Container : Docker v26.0.0
-- CI/CD : Jenkins v2.440.1
-- Notification : Slack plugin
+* 💻 OS : CentOS 8, Linux
+* 🏗 Container : Docker v26.0.0
+* 🔄 CI/CD : Jenkins v2.440.1
+* 🔔 Notification : Slack plugin
 </details>
 
 # 1️⃣ Jenkins
