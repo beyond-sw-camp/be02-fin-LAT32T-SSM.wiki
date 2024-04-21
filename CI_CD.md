@@ -23,7 +23,7 @@
 
 # 1️⃣ Jenkins
 <p align="center">
-<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/a3ccebff-8599-4240-8b46-17eb0450ece7"></p>
+<img width="65%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/a3ccebff-8599-4240-8b46-17eb0450ece7"></p>
 
 * 현재 LAT32T 프로젝트에서 CI/CD 도구로 젠킨스를 사용하고 있다.
 * 프론트 엔드와 백 엔드를 젠킨스 파일(파이프 라인)로 관리하고 있다.
@@ -33,12 +33,12 @@
 
 # 2️⃣ Jenkins vs GitHub Action
 <p align="center">
-<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/36d24503-ba2e-4e8e-a73f-bb1480e0034d">
+<img width="65%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/36d24503-ba2e-4e8e-a73f-bb1480e0034d">
 <br>Jenkins VS GitHub Actions</p>
 
 ## 🥊 젠킨스와 깃허브 액션 비교
 <p align="center">
-<img width="85%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/73027118-c689-41e1-9823-3b1fcc7da1b2">
+<img width="90%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/73027118-c689-41e1-9823-3b1fcc7da1b2">
 <br>젠킨스와 깃허브 액션 비교 표</p>
 
 ### 💡 젠킨스를 선택한 이유
@@ -55,7 +55,7 @@
 
 # 3️⃣ VMware vs Docker In Docker
 <p align="center">
-<img width="50%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/7b9bd682-5264-4f7b-9d60-14f044e54b7e">
+<img width="65%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/7b9bd682-5264-4f7b-9d60-14f044e54b7e">
 <br>VMware vs Docker In Docker</p>
 
 ## 🥊 가상 머신으로 띄우기와 도커로 띄우기 비교
@@ -64,7 +64,7 @@
 
 # 4️⃣ Backend 파이프라인
 <p align="center">
-<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/43179ab5-61d4-4a9f-b063-4a7808fb41f2">
+<img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/43179ab5-61d4-4a9f-b063-4a7808fb41f2">
 <br>Backend 파이프라인</p>
 
 1. 🚀 git push
@@ -93,14 +93,14 @@
 
 <br>
 <p align="center">
-<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/42ef13b8-70ff-4d3d-8fcb-5d76115b9c1a">
+<img width="85%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/42ef13b8-70ff-4d3d-8fcb-5d76115b9c1a">
 <br>Backend 파이프라인 빌드 완료 사진</p>
 
 <br>
 
 # 5️⃣ Frontend 파이프라인
 <p align="center">
-<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/e51a610e-6f53-4cad-ab10-36f201410c1d">
+<img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/e51a610e-6f53-4cad-ab10-36f201410c1d">
 <br>Frontend 파이프라인</p>
 
 1. 🚀 git push
@@ -128,7 +128,7 @@
 
 <br>
 <p align="center">
-<img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/0500c9f6-091f-48ac-8af4-bfc70912d657">
+<img width="85%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/0500c9f6-091f-48ac-8af4-bfc70912d657">
 <br>Frontend 파이프라인 빌드 완료 사진</p>
 
 <br>
