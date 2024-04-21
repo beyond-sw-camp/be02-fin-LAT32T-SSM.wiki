@@ -39,7 +39,50 @@
 * 카프카를 사용하기 위해 카프카 서비스 이름을 설정하였다.
 
 ### ✅ Spring Cloud Data Flow
-스프링 배치 도커 이미지를 task로 등록하고 스케줄을 설정하여 일정 시간(1분)마다 크론 잡을 생성한다.
+1. 일정 알람을 구현한 스프링 배치 도커 이미지를 application으로 등록했다.
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/e6801044-13ad-40b4-bb97-c7ac526e747a"><br>SCDF 어플리케이션 생성</p>
+2. 일정 알람 기능에 맞게 start 포인트와 end 포인트 사이에 등록한 application을 배치한 후 task를 생성했다.
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/0f36da7d-ce44-49f5-be23-389ef9004d00"><br>SCDF 태스크 생성</p>
+3. 일정 시간(1분)마다 스프링 배치가 실행이 되도록 스케줄을 설정했다.
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/85c4b758-9132-482d-9a21-b6ae696b8406"><br>SCDF 스케쥴 생성</p>
+➡️ K8S에 크론잡이 생성되며 SSM에 등록된 일정을 1분마다 조회하고 시작 10분 전인 일정을 가진 사용자에게 알람을 보낸다.
+
+### ✅ Cronjob
+* 정해진 시간에 자동으로 실행되어야 할 작업을 스케줄링하기 위해 사용
+  1. 크론잡
+    * SCDF로 K8S에 크론잡이 생성
+    * *****(크론표현식) : 1분에 한번 작업 실행
+    * 잡을 생성
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/56e6ab57-a162-4040-b001-4443efb3198a"><br>크론잡 생성</p>
+  2. 잡
+    * 크론잡에 포함된 템플릿을 기반으로 파드를 생성
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/ed184ece-a98a-40a5-9ac6-9792697d51df"><br>잡 생성</p>
+  3. 파드
+    * 실제 작업을 수행
+    * 작업이 완료되면 파드 종료
+    <p align="center">
+    <br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/422cf91b-5c79-4af9-a7d0-c5b42c9e0b8a"><br>파드 생성</p>
+
+* 문제 상황
+> 크론잡으로 생성된 파드들이 작업 완료 후 종료되지 않아 히카리 풀에 있는 모든 커넥션을 소모.
+> ➡️ 데이터베이스와의 연결이 끊어져 SSM이 제대로 동작하지 않는다.
+
+<p align="center">
+<br><img width="80%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/89e64e0f-bb04-44cc-b32b-8d069adc7b94"><br>mariaDB 파드 로그</p>
+
+* 문제 원인
+> pom.xml에 spring-boot-starter-web 의존성이 포함
+  1. 스프링 부트는 내장된 톰캣서버를 사용하여 웹 서버를 시작하고 웹 서버는 HTTP 요청을 처리하기 위해 계속 실행 상태를 유지
+    ➡️ 애플리케이션이 특정 작업을 완료한 후에도 내장 서버가 계속 실행 상태에 있기 때문에 잡이 자동으로 종료되지 않음
+  2. 잡이 종료되지 않고 계속 실행되면서 모든 데이터베이스 커넥션을 소모
+
+* 문제 해결
+  * pom.xml에 있는 스프링 부트 웹 라이브러리를 삭제 후 다시 도커 이미지를 빌드 한다.
 
 ### ✅ Kafka
 도커 이미지를 통해서 생성
