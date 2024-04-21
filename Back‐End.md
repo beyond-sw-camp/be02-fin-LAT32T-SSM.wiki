@@ -20,13 +20,33 @@
 <summary><b>MVC 패턴</b></summary>
 
 * Model, View, Controller라는 3가지 구성 요소로 이루어진 소프트웨어 엔지니어링 아키텍처 패턴
+  1. 모델(Model)
+     * 데이터와 비즈니스 로직을 처리. 
+     * Controller에게 받은 데이터를 가공하는 역할을 수행
+  2. 뷰(View)
+     * 사용자 인터페이스 요소. 
+     * Controller에게 받은 Model의 데이터를 사용자에게 시각적으로 보여주기 위한 역할을 수행
+  3. 컨트롤러(Controller)
+     * Model과 View 사이에서 데이터 흐름을 제어
+     * 사용자가 접근한 URL에 따라 요청을 파악하고 URL에 적절한 Method를 호출하여 Service에서 비즈니스 로직을 처리
 
   <br><img src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/9d76309a-4bd5-4e8c-bee7-b5d90905fd5f">
 
 <summary><b>레이어드 아키텍처</b></summary>
 
 * 소프트웨어 설계를 위한 일반적인 아키텍처 패턴 중 하나
-
+* 애플리케이션을 명확하게 구분된 여러 계층으로 나누는 방식
+  1. 프레젠테이션 계층 (Presentation Layer)
+     * 사용자 인터페이스(UI)와 사용자 경험(UX)을 담당
+     * 사용자의 입력을 받아 처리하고, 사용자에게 정보를 시각적으로 표현
+  2. 비즈니스 로직 계층 (Business Logic Layer)
+     * 데이터의 처리 및 변환, 계산, 비즈니스 규칙의 실행 등을 담당
+     * 애플리케이션의 핵심 기능과 비즈니스 규칙을 구현
+  3. 퍼시스턴스 계층 (Persistence Layer)
+     * 데이터를 생성, 읽기, 업데이트, 삭제(CRUD)하는 로직을 관리하는 계층
+     * 데이터를 영구 저장소에 저장하고 필요할 때 해당 데이터를 검색
+  4. 데이터 계층 (Database Layer)
+      * 실제 데이터를 저장하는 계층
 <p align="center">
   <br><img width="500" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/149076608/154a8869-802b-4edb-a53e-8a58458ca1cb"></p>
 
