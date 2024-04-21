@@ -38,8 +38,9 @@
 
 ## 🥊 젠킨스와 깃허브 액션 비교
 <p align="center">
-<img width="90%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/73027118-c689-41e1-9823-3b1fcc7da1b2">
+<img width="90%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/14a12f44-8010-4e2c-a2fb-0b1a9a58593d">
 <br>젠킨스와 깃허브 액션 비교 표</p>
+
 
 ### 💡 젠킨스를 선택한 이유
 * 젠킨스에서는 대시보드를 제공하여 개발자가 관리할 수 있고, 하나의 파이프 라인으로 전체 CI/CD를 관리할 수 있기 때문에 LAT32T 프로젝트에 적용하였다.
