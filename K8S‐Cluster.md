@@ -94,15 +94,15 @@
 * mariadb는 도커 이미지를 통해 Rolling Update 방식으로 디플로이먼트가 생성된다.
 * PVC와 PV를 사용하여 재 생성시 데이터 휘발이 되지 않도록 설정하였다.
 
-### ✅ 무중단 배포(Rolling Update)
-무중단 배포 방식으로 Rolling Update를 사용하였다.
 
-<br>
-
-## 2️⃣ 주요 사용 기술 설명
 ### ✅ Calico
 
 ### ✅ Metallb
+<br>
+
+## 2️⃣ 무중단 배포 방식
+### ✅ Rolling Update
+무중단 배포 방식으로 Rolling Update를 사용하였다.
 
 <br>
 
