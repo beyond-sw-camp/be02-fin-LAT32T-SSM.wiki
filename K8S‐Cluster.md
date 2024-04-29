@@ -52,7 +52,7 @@
 
 ### ✅ Cronjob
 * 정해진 시간에 자동으로 실행되어야 할 작업을 스케줄링하기 위해 사용
-  1. 크론잡
+    1. 크론잡
     * SCDF로 K8S에 크론잡이 생성
     * *****(크론표현식) : 1분에 한번 작업 실행
     * 잡을 생성
@@ -77,9 +77,9 @@
 
 * 문제 원인
 > pom.xml에 spring-boot-starter-web 의존성이 포함
-  1. 스프링 부트는 내장된 톰캣서버를 사용하여 웹 서버를 시작하고 웹 서버는 HTTP 요청을 처리하기 위해 계속 실행 상태를 유지
-    ➡️ 애플리케이션이 특정 작업을 완료한 후에도 내장 서버가 계속 실행 상태에 있기 때문에 잡이 자동으로 종료되지 않음
-  2. 잡이 종료되지 않고 계속 실행되면서 모든 데이터베이스 커넥션을 소모
+1. 스프링 부트는 내장된 톰캣서버를 사용하여 웹 서버를 시작하고 웹 서버는 HTTP 요청을 처리하기 위해 계속 실행 상태를 유지
+   ➡️ 애플리케이션이 특정 작업을 완료한 후에도 내장 서버가 계속 실행 상태에 있기 때문에 잡이 자동으로 종료되지 않음
+2. 잡이 종료되지 않고 계속 실행되면서 모든 데이터베이스 커넥션을 소모
 
 * 문제 해결
 > pom.xml에 있는 스프링 부트 웹 라이브러리를 삭제 후 다시 스케줄링 작업을 진행한다.
@@ -111,23 +111,28 @@
 <img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/8815ba0a-1385-4117-b79b-36e9c13895e1">
 <br>k8s 모니터링 구성 사진</p>
 
-### Prometheus
-각 파드들의 Metric 데이터를 수집하는 도구
+### 🖥 Prometheus
+* Prometheus는 각 파드들의 Metric 데이터를 수집하는 도구로 k8s 클러스터 구성에서 monitoring 네임스페이스로 구분하여 사용하고 있다.
+* Prometheus는 마스터 노드와 각 워커 노드에 있는 Node-Exporter를 통해 노드의 Metric 데이터를 수집한다.
+* Prometheus는 해당 데이터들을 수집하여 저장하고 해당 데이터를 그라파나 서버에서 시각화하기 위해 그라파나에서 접근이 가능하도록 NodePort 서비스 타입을 사용하였다.
 
 <br>
 
-### Grafana
-<p align="center">
+### 🖥 Grafana
+<p style="font-size: 10px" align="center">
 <img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/b8036d65-b2cd-4d18-8c6f-f66b71729496">
 <br>그라파나 모니터링 사진</p>
 
-Metric 데이터를 시각화해주는 도구
+* Grafana는 Prometheus에서 전달해준 Metric 데이터를 시각화해주는 도구이다.
+* k8s 클러스터 구성에서 monitoring 네임스페이스로 구분하여 사용하고 있다.
+* Grafana에서는 마스터 노드와 각 워커 노드들의 metric 데이터를 시각화하여 대시보드를 통해 관리자에게 보여준다.
 
 <br>
 
-### Kafka UI
-<p align="center">
+### 🖥 Kafka Dashboard
+<p style='font-size:10px' align="center">
 <img width="100%" src="https://github.com/beyond-sw-camp/be02-fin-LAT32T-SSM/assets/80888180/c8130f64-5a32-48dd-94de-f5549508f826">
 <br>Kafka UI 사진</p>
 
-카프카 메시지 브로커와 토픽을 모니터링 하기 위한 도구
+* 카프카 대시보드로 UI for Apache Kafka를 사용하였다.
+* 주로 카프카 브로커의 상태, 토픽의 상태, 메시지의 상태를 모니터링 하기 위해 사용하였다.
